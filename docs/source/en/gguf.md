@@ -26,8 +26,29 @@ The GGUF format also supports many quantized data types (refer to [quantization 
 
 Transformers supports loading models stored in the GGUF format for further training or finetuning. The GGUF checkpoint is **dequantized to fp32** where the full model weights are available and compatible with PyTorch.
 
-> [!TIP]
-> Models that support GGUF include Llama, Mistral, Qwen2, Qwen2Moe, Phi3, Bloom, Falcon, StableLM, GPT2, Starcoder2, and [more](https://github.com/huggingface/transformers/blob/main/src/transformers/integrations/ggml.py)
+The list below shows models that support GGUF. Open a GitHub issue or pull request to add support for a model.
+
+<details>
+<summary>Show supported models</summary>
+
+* [BLOOM](./model_doc/bloom)
+* DeciLM
+* [Falcon](./model_doc/falcon)
+* [Gemma2](./model_doc/gemma2), [Gemma 3](./model_doc/gemma3), and [Gemma4](./model_doc/gemma4)
+* [GPT-2](./model_doc/gpt2) and [GptOss](./model_doc/gpt_oss)
+* [LFM2](./model_doc/lfm2)
+* [Llama](./model_doc/llama)
+* [Mamba](./model_doc/mamba)
+* [MiniMax-M2](./model_doc/minimax_m2)
+* [Mistral](./model_doc/mistral)
+* [Nemotron](./model_doc/nemotron)
+* [Phi-3](./model_doc/phi3)
+* [Qwen2](./model_doc/qwen2), [Qwen2MoE](./model_doc/qwen2_moe), [Qwen3](./model_doc/qwen3), and [Qwen3MoE](./model_doc/qwen3_moe)
+* [StableLM](./model_doc/stablelm)
+* [Starcoder2](./model_doc/starcoder2)
+* [T5](./model_doc/t5) and [UMT5](./model_doc/umt5)
+
+</details>
 
 Add the `gguf_file` parameter to [`~PreTrainedModel.from_pretrained`] to specify the GGUF file to load.
 
